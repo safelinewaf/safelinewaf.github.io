@@ -90,6 +90,7 @@ npx serve .
 - 页面地址：`https://safelinewaf.github.io/`
 - 根目录的 `.nojekyll` 已禁止 Jekyll 处理，静态文件会直接发布。
 - 默认使用 GitHub 二级域名，不需要 `CNAME` 文件；以后要绑定 `waf.tolpl.com` 时再加 `CNAME` 并改回绝对域名。
+- 当前 GitHub Pages 已部署完成。`waf.tolpl.com` 上仍是旧页面，如不再使用建议做 301 跳转到新地址，避免两个版本同时被收录。
 
 ### SEO / GEO
 
