@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://safelinewaf.github.io/sitemap.xml
+
+# 第三方雷池 WAF 邀请推广页；产品与价格信息以雷池官方页面为准。

@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1"
+        xmlns:video="http://www.google.com/schemas/sitemap-video/1.1">
+  <url>
+    <loc>https://safelinewaf.github.io/</loc>
+    <lastmod>2026-12-18</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+    <image:image>
+      <image:loc>https://safelinewaf.github.io/assets/images/og-cover.jpg</image:loc>
+      <image:caption>雷池 SafeLine WAF 邀请 95 折，专业版 ¥3,420/年，商业版 ¥17,099.05/年</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://safelinewaf.github.io/assets/images/console-logs.webp</image:loc>
+      <image:caption>雷池 WAF 控制台攻击日志：SQL 注入、XSS、命令注入、信息泄露均显示已拦截</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://safelinewaf.github.io/assets/images/console-detail.webp</image:loc>
+      <image:caption>雷池 WAF SQL 注入攻击详情和命中模块</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://safelinewaf.github.io/assets/images/console-dashboard.webp</image:loc>
+      <image:caption>雷池 WAF 统计报表：请求、拦截与响应趋势</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://safelinewaf.github.io/assets/images/commercial-statistics.webp</image:loc>
+      <image:caption>雷池 WAF 9.4.7 商业版统计报表</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://safelinewaf.github.io/assets/images/commercial-tamper.webp</image:loc>
+      <image:caption>雷池 WAF 商业版网页防篡改控制台</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://safelinewaf.github.io/assets/images/commercial-security.webp</image:loc>
+      <image:caption>雷池 WAF 安全态势：攻击防护趋势与攻击源 IP</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://safelinewaf.github.io/assets/images/engine-performance.gif</image:loc>
+      <image:caption>雷池 WAF 商业版检测引擎性能配置：单线程、均衡、最大性能模式</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://safelinewaf.github.io/assets/images/dashboard-poster.webp</image:loc>
+      <image:caption>雷池 WAF 安全防护监控大屏</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://safelinewaf.github.io/assets/images/register-page.webp</image:loc>
+      <image:caption>长亭百川云注册页</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://safelinewaf.github.io/assets/images/plan-select.webp</image:loc>
+      <image:caption>雷池授权商店：专业版与年度套餐</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://safelinewaf.github.io/assets/images/order-invite.webp</image:loc>
+      <image:caption>雷池授权订单页：推荐码立减与实付金额</image:caption>
+    </image:image>
+    <video:video>
+      <video:thumbnail_loc>https://safelinewaf.github.io/assets/images/dashboard-poster.webp</video:thumbnail_loc>
+      <video:title>雷池 WAF 安全防护监控大屏动态截图</video:title>
+      <video:description>雷池 WAF 9.4.7 商业版演示环境的安全防护监控大屏，展示近 24 小时访问、拦截、攻击 IP 与实时 Web 攻击。</video:description>
+      <video:content_loc>https://safelinewaf.github.io/assets/videos/dashboard-demo.webm</video:content_loc>
+      <video:duration>6</video:duration>
+      <video:publication_date>2026-12-18T00:00:00+08:00</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+  </url>
+</urlset>

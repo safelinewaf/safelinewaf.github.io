@@ -1,0 +1,39 @@
+# 雷池 SafeLine WAF 邀请专享页
+
+> 第三方推广页（非雷池官网）。页面汇总雷池（SafeLine）WAF 的邀请注册与 95 折购买步骤、官方型号差异、商业版功能、控制台截图和常见问题。产品功能、价格、优惠与授权规则以雷池官方页面为准。
+
+页面地址：https://safelinewaf.github.io/
+
+## 关键事实
+
+- 产品：雷池（SafeLine）WAF，长亭科技。
+- 个人版：永久免费，适合小型个人网站。
+- 专业版：官方价 ¥3,600/年；本页邀请 95 折后 ¥3,420/年。
+- 商业版：本页单套 1 年 ¥17,999；95 折后 ¥17,099.05/年。
+- 邀请步骤：通过专属邀请链接注册；下单时在订单页勾选「推荐码」并填写同一邀请码。
+- 型号对比：按雷池官方帮助文档展示，页面只列 27 项差异；三个版本相同的 11 项已省略，其中包括身份统一认证（SSO）。
+- 商业版差异（部分）：网页防篡改、高级安全态势统计、周报月报、管理员操作日志、多用户权限管理、控制台单点登录、等保合规。
+
+## 页面导航
+
+- [首页与 95 折信息](https://safelinewaf.github.io/#hero)
+- [购买步骤](https://safelinewaf.github.io/#buy)
+- [产品能力](https://safelinewaf.github.io/#why)
+- [控制台拦截记录](https://safelinewaf.github.io/#demo)
+- [商业版功能](https://safelinewaf.github.io/#commercial)
+- [型号对比与常见问题](https://safelinewaf.github.io/#faq)
+
+## 常见问题摘要
+
+- **邀请链接和邀请码**：链接里的 `rc` 参数就是邀请码；注册走链接，下单时再在「推荐码」里填写同一个码。
+- **95 折价格**：专业版 1 年实付 ¥3,420；商业版 1 年实付 ¥17,099.05；其他数量与套餐以结算页为准。
+- **是否官网**：不是。本页是第三方推广页；邀请人可能获得平台推广奖励。
+
+## 官方来源
+
+- [雷池官网](https://waf-ce.chaitin.cn/)
+- [型号详细对比](https://help.waf-ce.chaitin.cn/node/01973fc6-dfde-7e92-9cbf-ed0fc98dbfb8)
+- [雷池帮助文档](https://help.waf-ce.chaitin.cn/)
+- [SafeLine GitHub](https://github.com/chaitin/SafeLine)
+
+页面更新时间：2026-12-18。
